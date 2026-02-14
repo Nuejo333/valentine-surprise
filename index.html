@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Tornado Valentine 💖</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            hand: ['Pacifico', 'cursive'],
+            body: ['Quicksand', 'sans-serif'],
+          },
+          colors: {
+            'val-red': '#ff4d6d',
+            'val-pink': '#ff758f',
+            'val-light': '#fff0f3',
+            'val-dark': '#c9184a',
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      margin: 0;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+
+<body class="bg-val-light text-gray-800 font-body">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
